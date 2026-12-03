@@ -66,7 +66,7 @@ The DVS path:
 Log converter → difference amplifier → comparator → event generator.
 Operates continuously and asynchronously, exactly as described in Lecture 6.2.
 
-The APS path:
+The APS (Active Pixel Sensor) path:
 Direct photodiode readout → sample-and-hold → column amplifier → analog-to-digital converter.
 Produces conventional grayscale frames when triggered. Operates synchronously, on-demand,
 at any frame rate from 0 to the maximum supported by the readout circuit.
